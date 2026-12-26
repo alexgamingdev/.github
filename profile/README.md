@@ -26,7 +26,7 @@
   <a href="https://github.com/alexgamingdev"><img src="https://img.shields.io/badge/GitHub-alexgamingdev-000000?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
   <a href="https://youtube.com/@alexgamingdev"><img src="https://img.shields.io/badge/YouTube-%40alexgamingdev-000000?style=flat-square&logo=youtube&logoColor=1E90C4" alt="YouTube" /></a>
   <a href="https://instagram.com/alexgaming.dev"><img src="https://img.shields.io/badge/Instagram-%40alexgaming.dev-000000?style=flat-square&logo=instagram&logoColor=1E90C4" alt="Instagram" /></a>
-  <a href="https://bsky.app/profile/alexgaming.dev"><img src="https://img.shields.io/badge/Bluesky-alexgaming.is--a.dev-000000?style=flat-square&logo=bluesky&logoColor=1E90C4" alt="Bluesky" /></a>
+  <a href="https://bsky.app/profile/alexgaming.dev"><img src="https://img.shields.io/badge/Bluesky-alexgaming.dev-000000?style=flat-square&logo=bluesky&logoColor=1E90C4" alt="Bluesky" /></a>
   <a href="https://linkedin.com/in/alexgamingdev"><img src="https://img.shields.io/badge/LinkedIn-alexgamingdev-000000?style=flat-square&logo=linkedin&logoColor=1E90C4" alt="LinkedIn" /></a>
 </p>
 
