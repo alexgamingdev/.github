@@ -17,7 +17,7 @@
 <!-- PRIMARY ACTION & STATUS BADGES -->
 <p>
   <a href="https://alexgaming.dev"><img src="https://img.shields.io/badge/Website-alexgaming.dev-1E90C4?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF" alt="Website" /></a>
-  <a href="https://alexgaming.is-a.dev"><img src="https://img.shields.io/badge/Main%20Hub-alexgaming.is--a.dev-000000?style=for-the-badge&logo=vercel&logoColor=92F507" alt="Main Hub" /></a>
+  <a href="https://alexgaming.dev"><img src="https://img.shields.io/badge/Main%20Hub-alexgaming.is--a.dev-000000?style=for-the-badge&logo=vercel&logoColor=92F507" alt="Main Hub" /></a>
   <a href="mailto:info@alexgaming.is-a.dev"><img src="https://img.shields.io/badge/Email-Contact-1E90C4?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email" /></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="https://github.com/alexgamingdev"><img src="https://img.shields.io/badge/GitHub-alexgamingdev-000000?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
   <a href="https://youtube.com/@alexgamingdev"><img src="https://img.shields.io/badge/YouTube-%40alexgamingdev-000000?style=flat-square&logo=youtube&logoColor=1E90C4" alt="YouTube" /></a>
   <a href="https://instagram.com/alexgaming.dev"><img src="https://img.shields.io/badge/Instagram-%40alexgaming.dev-000000?style=flat-square&logo=instagram&logoColor=1E90C4" alt="Instagram" /></a>
-  <a href="https://bsky.app/profile/alexgaming.is-a.dev"><img src="https://img.shields.io/badge/Bluesky-alexgaming.is--a.dev-000000?style=flat-square&logo=bluesky&logoColor=1E90C4" alt="Bluesky" /></a>
+  <a href="https://bsky.app/profile/alexgaming.dev"><img src="https://img.shields.io/badge/Bluesky-alexgaming.is--a.dev-000000?style=flat-square&logo=bluesky&logoColor=1E90C4" alt="Bluesky" /></a>
   <a href="https://linkedin.com/in/alexgamingdev"><img src="https://img.shields.io/badge/LinkedIn-alexgamingdev-000000?style=flat-square&logo=linkedin&logoColor=1E90C4" alt="LinkedIn" /></a>
 </p>
 
@@ -91,11 +91,11 @@ Community input is welcome. If you have suggestions or want to improve our tools
 
 | Platform | Handle / Domain |
 | :--- | :--- |
-| **Website** | [alexgaming.dev](https://alexgaming.dev) / [alexgaming.is-a.dev](https://alexgaming.is-a.dev) |
+| **Website** | [alexgaming.dev](https://alexgaming.dev) / [alexgaming.dev](https://alexgaming.dev) |
 | **GitHub** | [github.com/alexgamingdev](https://github.com/alexgamingdev) |
 | **YouTube** | [youtube.com/@alexgamingdev](https://youtube.com/@alexgamingdev) |
 | **Instagram** | [instagram.com/alexgaming.dev](https://instagram.com/alexgaming.dev) (`@alexgaming.dev`) |
-| **Bluesky** | [bsky.app/profile/alexgaming.is-a.dev](https://bsky.app/profile/alexgaming.is-a.dev) |
+| **Bluesky** | [bsky.app/profile/alexgaming.dev](https://bsky.app/profile/alexgaming.dev) |
 | **LinkedIn** | [linkedin.com/in/alexgamingdev](https://linkedin.com/in/alexgamingdev) |
 | **Email** | [info@alexgaming.is-a.dev](mailto:info@alexgaming.is-a.dev) |
 
