@@ -17,7 +17,7 @@
 <!-- PRIMARY ACTION & STATUS BADGES -->
 <p>
   <a href="https://alexgaming.dev"><img src="https://img.shields.io/badge/Website-alexgaming.dev-1E90C4?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF" alt="Website" /></a>
-  <a href="https://alexgaming.dev"><img src="https://img.shields.io/badge/Main%20Hub-alexgaming.is--a.dev-000000?style=for-the-badge&logo=vercel&logoColor=92F507" alt="Main Hub" /></a>
+  <a href="https://alexgaming.dev"><img src="https://img.shields.io/badge/Main%20Hub-alexgaming.dev-000000?style=for-the-badge&logo=vercel&logoColor=92F507" alt="Main Hub" /></a>
   <a href="mailto:info@alexgaming.is-a.dev"><img src="https://img.shields.io/badge/Email-Contact-1E90C4?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email" /></a>
 </p>
 
